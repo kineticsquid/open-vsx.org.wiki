@@ -52,14 +52,14 @@ Or, if the scanning detects your extension (namespace.extension) matches a VS Co
 
 #### 6. Other Violations
 The Open VSX Terms of Use and Publishers Agreement provide constraints on what your extension implementations can and can't do. Examples of prohibited implementations:
--Modifying another extension or the IDE, without notifying the user
--Creating a back channel into an IDE for remote command execution, without disclosing to the user
--Purposefully evading rate and or usage limits or other license terms
--Purposefully evading static analysis scanners (e.g. by hiding or obfuscating end points)
--Misrepresenting an extension’s function in documentation, e.g. failing to disclose all information transmitted outside the IDE, including its destination
--Violating a commercial or open source license, e.g. replacing the copyright statement on an MIT license
--Violating intellectual property rights, e.g. using a trademark without permission.
--Creating confusion between another pre-existing extension with extension name, namespace, display name and/or images.
+ - Modifying another extension or the IDE, without notifying the user
+ - Creating a back channel into an IDE for remote command execution, without disclosing to the user
+ - Purposefully evading rate and or usage limits or other license terms
+ - Purposefully evading static analysis scanners (e.g. by hiding or obfuscating end points)
+ - Misrepresenting an extension’s function in documentation, e.g. failing to disclose all information transmitted outside the IDE, including its destination
+ - Violating a commercial or open source license, e.g. replacing the copyright statement on an MIT license
+ - Violating intellectual property rights, e.g. using a trademark without permission.
+ - Creating confusion between another pre-existing extension with extension name, namespace, display name and/or images.
 
 The vast majority of extensions at Open VSX are open source. This means you have the right to use the source code to create and publish a derivative work. However, be sure to indicate yours is a derivative work (e.g. in your documentation and by working from a fork). Distinguish it from the original with your extension name, namespace and display name.
 
