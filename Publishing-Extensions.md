@@ -37,7 +37,7 @@ Package your extension using the [vsce](https://www.npmjs.com/package/@vscode/vs
 
 Once you have a `.vsix` file, you use the 'Publish' link in the upper right and then 'Publish Extension' to select or drag and drop the `.vsix` file. 
 
-#### 5. Extension scanning
+#### 5. Scanning for Potential Malware
 
 Your extension is checked automatically during publishing. Checks include:
 
@@ -48,15 +48,30 @@ Your extension is checked automatically during publishing. Checks include:
 
 If one or more of the scans suspect malware you will either receive a rejection message with the reason or your extension will be quarantined and remain in an "under review" state unless it is reviewed by an admin. If you disagree with this assessment, create an issue in [EclipseFdn/open-vsx.org](https://github.com/EclipseFdn/open-vsx.org/issues).
 
-Or, if the scanning detects your extension (namespace.extension) matches a VS Code Marketplace extension (publisher.extension) and you do not have 'owner' rights to the namespace, your extension will remain an "under review" state. If this happens, create an issue in [EclipseFdn/open-vsx.org](https://github.com/EclipseFdn/open-vsx.org/issues).
+Or, if the scanning detects your extension (namespace.extension) matches a VS Code Marketplace extension (publisher.extension) and you do not have 'owner' rights to the namespace, you will see a message "<namespace> already exists in another gallery, so this extension stays inactive until the namespace is claimed and ownership verified." and your extension will remain an "under review" state. If this happens, create an issue in [EclipseFdn/open-vsx.org](https://github.com/EclipseFdn/open-vsx.org/issues) to request ownership of the namespace. Use the special issue template for this and take care to address the evidence requirements based on the options laid out in the template. Once approved, you will be granted ownership of the namespace and your extension will be released and be available for use.
 
-#### 6. See the result
+#### 6. Other Violations
+The Open VSX Terms of Use and Publishers Agreement provide constraints on what your extension implementations can and can't do. Examples of prohibited implementations:
+-Modifying another extension or the IDE, without notifying the user
+-Creating a back channel into an IDE for remote command execution, without disclosing to the user
+-Purposefully evading rate and or usage limits or other license terms
+-Purposefully evading static analysis scanners (e.g. by hiding or obfuscating end points)
+-Misrepresenting an extension’s function in documentation, e.g. failing to disclose all information transmitted outside the IDE, including its destination
+-Violating a commercial or open source license, e.g. replacing the copyright statement on an MIT license
+-Violating intellectual property rights, e.g. using a trademark without permission.
+-Creating confusion between another pre-existing extension with extension name, namespace, display name and/or images.
+
+The vast majority of extensions at Open VSX are open source. This means you have the right to use the source code to create and publish a derivative work. However, be sure to indicate yours is a derivative work (e.g. in your documentation and by working from a fork). Distinguish it from the original with your extension name, namespace and display name.
+
+You can help us and your users by publishing a public repo for your extension. Publish contact information in your GitHub profile so we and others can contact you. Be sure to include a link for reporting bugs. Finally, don’t obfuscate your code, though minification is OK.
+
+#### 7. See the result
 
 Immediately after publishing, your extension will appear on your settings in a 'Deactivated' state. In this state it will also not be visible on the main page. This is because processing of extensions is done asynchronously. Once processing of your extension completes and assuming no errors, it will show as active. Normally this takes 5 ot 10 seconds. It can take longer if your extension is large, has a lot of files, and/or the server is busy. 
 
 When your extension becomes visible on the main page, you will see that it has a warning label on it, "That user account is not a verified publisher of the namespace". This is because you are not the owner of the namespace you published under.
 
-#### 7. Namespace Creation and Ownership
+#### 8. Namespace Creation and Ownership
 Using this publish link will cause a namespace matching your GitHub ID to be created when the extension is published. You will be granted "contributor" authority to the namespace. In order to remove the warning label from your extension on the main page, you need to be granted "owner" authority to your namespace. See [Managing Namespaces](./Managing-Namespaces) for how to request ownerrship of your namespace.
 
 ### Publishing with the `ovsx` Command
