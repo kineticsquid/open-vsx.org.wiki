@@ -10,34 +10,24 @@ If the extension is open source or otherwise permits redistribution, you can [re
 
 ### Getting Started
 
+#### Publisher Agreement
+
+You must have a signed Publisher Agreement to proceed. See [Publisher Agreement](./Publisher-agreement) if you don't.
+
 #### Preserving Identity Across Registries
 If you publish your extension on both the VS Code Marketplace and the Open VSX Registry, it is our strong desire to have you use the same identifier between registries. I.e. same extension name and same publisher account/namespace. This prevents confusion among users of the registries.
 
 Further, in an effort to prevent extension squatting, if an extension exists on the VS Code Marketplace, you must own the the Open VSX namespace ('owner' rights vs 'contributor' rights) that corresponds to the same VS Code Marketplace account before you can publish the extension on Open VSX.
 
-#### 1. Create an Eclipse account
-
-An eclipse.org account is necessary to sign a Publisher Agreement with the Eclipse Foundation. [Use this form to register](https://accounts.eclipse.org/user/register). It is important to fill in the _GitHub Username_ field and to use exactly the same GitHub account as when you log in to open-vsx.org.
-
-#### 2. Log in and sign the Publisher Agreement
-
-Log in to [open-vsx.org](https://open-vsx.org): click on the account icon on the top right corner, then authorize the application with your GitHub account.
-
-Navigate to the [open-vsx.org Profile](https://open-vsx.org/user-settings/profile) page (click on your avatar &rarr; _Settings_). Click on _Log in with Eclipse_ and then authorize the application to access your eclipse.org account.
-
-If the Eclipse login process is successful, you will see a button labeled _Show Publisher Agreement_ on your open-vsx.org profile page. Click that button, read the agreement text to the bottom and click _Agree_ if you consent to publishing under these terms.
-
-Note that the "Eclipse Contributor Agreement" (ECA) is a different agreement used to contribute code to Eclipse open-source projects.
-
-#### 3. Package
+#### 1. Package
 
 Package your extension using the [vsce](https://www.npmjs.com/package/@vscode/vsce) command. This will result in a `.vsix` file. Using other methods to compress and package files to produce a `.vsix` file is unreliable and is not supported. 
 
-#### 4. Upload
+#### 2. Upload
 
 Once you have a `.vsix` file, you use the 'Publish' link in the upper right and then 'Publish Extension' to select or drag and drop the `.vsix` file. 
 
-#### 5. Scanning for Potential Malware
+#### 3. Scanning for Potential Malware
 
 Your extension is checked automatically during publishing. Checks include:
 
@@ -50,7 +40,7 @@ If one or more of the scans suspect malware you will either receive a rejection 
 
 Or, if the scanning detects your extension (namespace.extension) matches a VS Code Marketplace extension (publisher.extension) and you do not have 'owner' rights to the namespace, you will see a message "<namespace> already exists in another gallery, so this extension stays inactive until the namespace is claimed and ownership verified." and your extension will remain an "under review" state. If this happens, create an issue in [EclipseFdn/open-vsx.org](https://github.com/EclipseFdn/open-vsx.org/issues) to request ownership of the namespace. Use the special issue template for this and take care to address the evidence requirements based on the options laid out in the template. Once approved, you will be granted ownership of the namespace and your extension will be released and be available for use.
 
-#### 6. Other Violations
+#### 4. Other Violations
 The Open VSX Terms of Use and Publishers Agreement provide constraints on what your extension implementations can and can't do. Examples of prohibited implementations:
  - Modifying another extension or the IDE, without notifying the user
  - Creating a back channel into an IDE for remote command execution, without disclosing to the user
@@ -65,13 +55,13 @@ The vast majority of extensions at Open VSX are open source. This means you have
 
 You can help us and your users by publishing a public repo for your extension. Publish contact information in your GitHub profile so we and others can contact you. Be sure to include a link for reporting bugs. Finally, don’t obfuscate your code, though minification is OK.
 
-#### 7. See the result
+#### 5. See the result
 
 Immediately after publishing, your extension will appear on your settings in a 'Deactivated' state. In this state it will also not be visible on the main page. This is because processing of extensions is done asynchronously. Once processing of your extension completes and assuming no errors, it will show as active. Normally this takes 5 ot 10 seconds. It can take longer if your extension is large, has a lot of files, and/or the server is busy. 
 
 When your extension becomes visible on the main page, you will see that it has a warning label on it, "That user account is not a verified publisher of the namespace". This is because you are not the owner of the namespace you published under.
 
-#### 8. Namespace Creation and Ownership
+#### 6. Namespace Creation and Ownership
 Using this publish link will cause a namespace matching your GitHub ID to be created when the extension is published. You will be granted "contributor" authority to the namespace. In order to remove the warning label from your extension on the main page, you need to be granted "owner" authority to your namespace. See [Managing Namespaces](./Managing-Namespaces) for how to request ownerrship of your namespace.
 
 ### Publishing with the `ovsx` Command

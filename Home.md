@@ -1,6 +1,7 @@
 ## Welcome to the open-vsx.org wiki!
 
 ### Publishing Extensions
+* [Publisher Agreement](./Publisher-agreement)
 * [Publishing Extensions](./Publishing-Extensions)
 * [Auto-Publishing Extensions](./Auto-Publishing-Extensions)
 
